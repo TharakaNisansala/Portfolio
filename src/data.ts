@@ -62,21 +62,21 @@ export const skillGroups: { label: string; items: Skill[] }[] = [
 
 export const experience = [
   {
-    period: 'Jun 2026 — Present',
+    period: 'June 2026 — Present',
     role: 'Full Stack Developer Intern',
     company: 'RAAHI Inc.',
     location: 'Remote',
     current: true,
-    highlight: 'Contributing to Izzy, an AI-powered travel assistant integrated with Google Gemini.',
+    highlight: 'Full-stack development across RAAHI applications, alongside hands-on Agentic AI implementation on Izzy, its AI-powered travel assistant.',
     points: [
       'Develop and maintain web application features using React.js, JavaScript, and TypeScript.',
       'Contribute to backend functionality using Node.js and Express.js.',
-      'Work on Izzy’s AI integration, information retrieval, conversation workflows, and response validation.',
-      'Work on authenticated traveler and professional conversation experiences.',
+      'Contribute to Izzy’s Google Gemini integration, information retrieval, conversation workflows, response validation, and authenticated traveler and professional experiences.',
+      'Apply Agentic AI concepts in practice by designing, developing, testing, and improving agent workflows, tool integration, context management, and reliable AI interactions.',
       'Debug application issues and improve application reliability.',
       'Collaborate through Git and GitHub-based development workflows.',
     ],
-    tags: ['React.js', 'TypeScript', 'Node.js', 'Express.js', 'Google Gemini API'],
+    tags: ['React.js', 'JavaScript', 'TypeScript', 'Node.js', 'Express.js', 'Google Gemini API', 'Agentic AI', 'Git', 'GitHub'],
   },
   {
     period: 'Mar 2026 — Aug 2026',
