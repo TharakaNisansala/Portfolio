@@ -17,19 +17,20 @@ export const profile = {
   portfolio: 'https://portfolio-delta-three-tvsftvjont.vercel.app/',
   resume: '/Tharaka_Nisansala_Balasooriya.pdf',
   resumeFileName: 'Tharaka_Nisansala_Balasooriya_CV.pdf',
-  intro: "I'm a Computer Science graduate with hands-on experience in full-stack development and AI-powered applications. Currently, I'm working on AI integration and intelligent application workflows while expanding my knowledge of Agentic AI, multi-agent systems, and LLM orchestration.",
+  intro: "I'm a Computer Science graduate with hands-on experience in full-stack development and AI-powered applications. Alongside my internship work, I built a Sri Lanka-focused travel assistant using LangGraph, tool-calling workflows, and multiple LLM providers.",
 }
 
 export const now = {
   working: 'Full Stack Developer Intern at RAAHI, contributing to Izzy, an AI travel assistant',
-  learning: 'LangGraph, LangChain & CrewAI',
+  learning: 'Agentic workflows, LLM reliability & intelligent automation',
 }
 
 export const about = {
-  lead: 'Computer Science graduate building practical, AI-powered software, and moving steadily toward Agentic AI engineering.',
+  lead: 'Computer Science graduate with full-stack experience and a growing focus on building reliable, agentic AI applications.',
   paragraphs: [
-    "I graduated with a B.Sc. (Honours) in Computer Science from the University of Jaffna and have worked across the full stack, from React and Next.js interfaces to Node.js, Express.js, and FastAPI backends. At RAAHI, I contribute to Izzy, an AI-powered travel assistant, where I work on Google Gemini API integration, retrieval, conversation workflows, and AI response validation.",
-    "I'm especially interested in LLM applications, Agentic AI, and multi-agent systems. I'm currently learning LangGraph, LangChain, and CrewAI through hands-on practice: picking up a concept, building something small with it, and figuring out why it works.",
+    "I graduated with a B.Sc. (Honours) in Computer Science from the University of Jaffna and have worked across the full stack, from React and Next.js interfaces to Node.js, Express.js, and FastAPI backends. At RAAHI, I contribute to Izzy, an AI-powered travel assistant, focusing on Google Gemini integration, retrieval, conversation workflows, and response validation.",
+    "As a personal project, I built a Sri Lanka-focused travel assistant with Python, LangChain, and LangGraph. It handles multi-turn conversations, asks for missing trip details, uses travel-data tools, and produces structured itineraries checked against the gathered results. I also implemented provider options for Gemini and Cloudflare Workers AI, with fallback and error-handling paths.",
+    "My interests include Artificial Intelligence, Agentic AI, Machine Learning, Large Language Models, Computer Vision, full-stack development, and intelligent automation. I enjoy turning new ideas into working software and improving it through testing and iteration.",
     "I learn quickly, adapt well, and enjoy working through problems on my own. Whatever I learn, I try to put into practice.",
   ],
 }
@@ -50,12 +51,12 @@ const practice = (name: string): Skill => ({ name, level: 'practice' })
 const learning = (name: string): Skill => ({ name, level: 'learning' })
 
 export const skillGroups: { label: string; items: Skill[] }[] = [
-  { label: 'AI & Agentic AI', items: [pro('Google Gemini API'), pro('LLM Integration'), practice('Prompt Engineering'), practice('Machine Learning'), practice('Computer Vision'), practice('MediaPipe'), practice('LangGraph'), learning('LangChain'), learning('CrewAI')] },
+  { label: 'AI & Agentic AI', items: [pro('Google Gemini API'), pro('LLM Integration'), practice('LangChain'), practice('LangGraph'), practice('Cloudflare Workers AI'), practice('GLM-4.7-Flash'), practice('Prompt Engineering'), practice('Machine Learning'), practice('Computer Vision'), practice('MediaPipe'), learning('CrewAI')] },
   { label: 'Programming Languages', items: [pro('Python'), pro('JavaScript'), pro('TypeScript'), pro('SQL'), practice('Java'), practice('C'), practice('C++'), practice('PHP')] },
   { label: 'Frontend', items: [pro('React.js'), pro('Next.js'), pro('HTML5'), pro('CSS3'), practice('Vite')] },
   { label: 'Backend', items: [pro('Node.js'), pro('Express.js'), pro('FastAPI'), pro('REST APIs'), practice('Flask'), practice('GraphQL')] },
   { label: 'Databases', items: [pro('PostgreSQL'), practice('MySQL'), practice('Supabase')] },
-  { label: 'Tools', items: [pro('Git'), pro('GitHub'), pro('Docker'), pro('VS Code'), practice('Jupyter Notebook')] },
+  { label: 'Tools', items: [pro('Git'), pro('GitHub'), pro('Docker'), pro('VS Code'), practice('Pytest'), practice('Ruff'), practice('Jupyter Notebook')] },
   { label: 'Cloud', items: [learning('AWS')] },
 ]
 
@@ -103,11 +104,33 @@ export type Project = {
   contributions?: string[]
   tags: string[]
   image?: string
+  imageAlt?: string
   links: { label: string; href: string; external?: boolean }[]
   note?: string
 }
 
 export const featuredProjects: Project[] = [
+  {
+    id: 'travel-agent',
+    title: 'AI Travel Assistant Agent',
+    kind: 'Personal · Agentic AI',
+    status: 'Ongoing',
+    description: 'A Sri Lanka-focused travel planner built as a single-agent LangGraph application. It gathers destination information through tools, asks for missing trip details, and creates itineraries grounded in the results.',
+    contributionsLabel: 'Agent capabilities',
+    contributions: [
+      'Multi-turn conversations with resumable threads and saved preferences',
+      'Structured trip-detail extraction and targeted clarification questions',
+      'Tool-based travel research, including weather, attractions, routing, and prices',
+      'Structured itineraries with follow-up edits, validation, and source grounding',
+      'Gemini and Cloudflare Workers AI provider support with fallback handling',
+      'Automated offline tests and Ruff linting',
+    ],
+    tags: ['Python', 'LangChain', 'LangGraph', 'Google Gemini API', 'Cloudflare Workers AI', 'GLM-4.7-Flash', 'Pytest', 'Ruff'],
+    image: '/ai-travel-agent-workflow.png',
+    imageAlt: 'Workflow diagram showing trip input, validation, clarification, response, and saved conversation state.',
+    links: [{ label: 'GitHub', href: 'https://github.com/TharakaNisansala/AI-Travel-Assistant-Agent', external: true }],
+    note: 'A personal, single-agent project; no bookings, payments, or live availability checks.',
+  },
   {
     id: 'izzy',
     title: 'Izzy — AI-Powered Travel Assistant',

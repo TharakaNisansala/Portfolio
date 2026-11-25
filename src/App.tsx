@@ -40,10 +40,10 @@ function ProjectLinks({ project }: { project: Project }) {
 }
 
 function ProjectCard({ project, index }: { project: Project; index: number }) {
-  const isFeature = project.id === 'izzy'
+  const isFeature = project.id === 'travel-agent'
   return <article className={`project-card project-${project.id}${isFeature ? ' is-feature' : ''}`} aria-labelledby={`project-${project.id}`}>
     {project.image
-      ? <img className="project-image" src={project.image} alt="" loading="lazy" decoding="async" />
+      ? <img className="project-image" src={project.image} alt={project.imageAlt ?? ''} loading="lazy" decoding="async" />
       : <div className="project-visual" aria-hidden="true"><span>{project.id === 'izzy' ? 'Gemini · Retrieval · Validation' : 'Agents · Tools · State · Graphs'}</span></div>}
     <div className="project-content">
       <div className="project-top">

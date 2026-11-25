@@ -120,6 +120,7 @@ h1 { max-width: 760px; margin-bottom: 24px; font-size: clamp(40px, 5.2vw, 66px);
 .project-card:hover { transform: translateY(-4px); background: var(--surface-strong); }
 .project-card.is-feature { grid-column: span 2; display: grid; grid-template-columns: .8fr 1.2fr; }
 .project-image { width: 100%; height: 190px; display: block; object-fit: cover; filter: saturate(.85); border-bottom: 1px solid var(--line); }
+.project-travel-agent .project-image { height: 100%; min-height: 340px; border: 0; object-fit: contain; background: #fff; }
 .project-visual { position: relative; display: flex; align-items: flex-end; min-height: 190px; padding: 22px 26px; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--accent) 30%, transparent) 1px, transparent 0) 0 0 / 18px 18px, var(--soft-accent); }
 .project-visual span { position: relative; color: var(--accent); font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .1em; }
 .is-feature .project-visual { min-height: 100%; border-bottom: 0; border-right: 1px solid var(--line); }
@@ -213,6 +214,7 @@ footer a:hover { color: var(--accent); }
   .hero { grid-template-columns: 1fr .75fr; gap: 44px; }
   .project-card.is-feature { grid-template-columns: 1fr; }
   .is-feature .project-visual { min-height: 190px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .project-travel-agent .project-image { height: auto; min-height: 0; max-height: 420px; border-bottom: 1px solid var(--line); }
 }
 @media (max-width: 860px) {
   .navbar { height: 68px; }
