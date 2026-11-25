@@ -128,7 +128,10 @@ export const featuredProjects: Project[] = [
     tags: ['Python', 'LangChain', 'LangGraph', 'Google Gemini API', 'Cloudflare Workers AI', 'GLM-4.7-Flash', 'Pytest', 'Ruff'],
     image: '/ai-travel-agent-workflow.png',
     imageAlt: 'Workflow diagram showing trip input, validation, clarification, response, and saved conversation state.',
-    links: [{ label: 'GitHub', href: 'https://github.com/TharakaNisansala/AI-Travel-Assistant-Agent', external: true }],
+    links: [
+      { label: 'Live demo', href: 'https://ai-travel-assistant-agent-sgu3f37zcadhlhvo8zrnma.streamlit.app/', external: true },
+      { label: 'GitHub', href: 'https://github.com/TharakaNisansala/AI-Travel-Assistant-Agent', external: true },
+    ],
     note: 'A personal, single-agent project; no bookings, payments, or live availability checks.',
   },
   {
